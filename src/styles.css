@@ -1,0 +1,16 @@
+.App {
+  font-family: sans-serif;
+}
+
+.folder-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.result {
+  display: flex;
+  justify-content: space-between;
+  width: 190px;
+  border-left: 1px solid black;
+  padding-left: 2px;
+}

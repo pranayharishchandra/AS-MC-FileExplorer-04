@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "folder1",
+    "isFolder": true,
+    "parent": [],
+    "children": [
+      {
+        "id": 2,
+        "name": "folder12",
+        "isFolder": true,
+        "parent": [1],
+        "children": [
+          {
+            "id": 3,
+            "name": "folder123",
+            "isFolder": true,
+            "parent": [1, 2],
+            "children": []
+          },
+          {
+            "id": 4,
+            "name": "file123",
+            "parent": [1, 2],
+            "isFolder": false
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "file12",
+        "parent": [1],
+        "isFolder": false
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "file1",
+    "isFolder": false,
+    "parent": []
+  },
+  {
+    "id": 7,
+    "name": "folder1",
+    "isFolder": true,
+    "parent": [],
+    "children": []
+  },
+  {
+    "id": 8,
+    "name": "file1",
+    "isFolder": false,
+    "parent": []
+  }
+]
